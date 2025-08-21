@@ -35,7 +35,6 @@ from transformers.utils import (
 )
 from .configuration_qwen2_parscale import Qwen2ParScaleConfig
 from typing import Any, Dict, List, Optional, Tuple, Union
-from torch.utils.checkpoint import checkpoint
 
 logger = logging.get_logger(__name__)
 
